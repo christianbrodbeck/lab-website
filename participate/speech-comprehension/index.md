@@ -4,9 +4,9 @@ title: Speech-Comprehension
 
 # {% include icon.html icon="fa-solid fa-flask" %}Speech Comprehension in Noisy Environments
 
-This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**. Full study details and eligibility criteria are provided in the Letter of Information:
+This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**. Below is the Letter of Information and Consent Form for this project, which participants read and sign before the test:
 
-- [Speech Comprehension — Letter of Information & Consent (PDF)]({{ "docs/binaural/letter-of-information.pdf" | relative_url }})
+- [Speech Comprehension — Letter of Information & Consent (PDF)]({{ "docs/binaural/Letter_of_Information-Consent.pdf" | relative_url }})
 
 <!-- section break -->
 
