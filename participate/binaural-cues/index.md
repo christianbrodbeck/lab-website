@@ -4,7 +4,25 @@ title: Binaural Cues
 
 # {% include icon.html icon="fa-solid fa-flask" %}Speech Comprehension in Noisy Environments
 
-This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**. For details, see the [Letter of Information & Consent (PDF)]({{ "docs/binaural/Letter_of_Information-Consent.pdf" | relative_url }}) which participants read and sign before the test. If you are interested in participating email us at <a href="mailto:soundlab@mcmaster.ca">soundlab@mcmaster.ca</a>.
+This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**.
+
+<!-- section break -->
+
+## Interested in Participating?
+
+You may be eligible if you:
+
+- are 18–60 years old
+- have normal hearing
+- are fluent in North American English (started learning it before age 10)
+
+You are not eligible if you have:
+
+- a hearing impairment
+- a neurological, speech or language disorder
+- limited proficiency in understanding English
+
+For details, see the [Letter of Information & Consent (PDF)]({{ "docs/binaural/Letter_of_Information-Consent.pdf" | relative_url }}), which participants read and sign before the test. To take part, email us at <a href="mailto:soundlab@mcmaster.ca">soundlab@mcmaster.ca</a>.
 
 <!-- section break -->
 
