@@ -1,10 +1,10 @@
 ---
-title: Speech-Comprehension
+title: Binaural Cues
 ---
 
 # {% include icon.html icon="fa-solid fa-flask" %}Speech Comprehension in Noisy Environments
 
-This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**. For details, see the [Letter of Information & Consent (PDF)]({{ "docs/binaural/Letter_of_Information-Consent.pdf" | relative_url }}) which participants read and sign before the test. 
+This webpage provides general information about the study and the research methods used in **Speech Comprehension in Noisy Environments**. For details, see the [Letter of Information & Consent (PDF)]({{ "docs/binaural/Letter_of_Information-Consent.pdf" | relative_url }}) which participants read and sign before the test. If you are interested in participating email us at <a href="mailto:soundlab@mcmaster.ca">soundlab@mcmaster.ca</a>.
 
 <!-- section break -->
 
@@ -21,7 +21,7 @@ This study investigates how the brain separates and understands speech when mult
 During the study, you will wear an EEG cap that records your brain activity while you listen to audiobook stories through earphones. In some parts of the experiment you will hear a single speaker, while in others you will hear two speakers (a male and a female narrator) at the same time. You will be asked to focus on one speaker and follow the story while ignoring the other. After each listening segment, you will answer a few comprehension questions about the story you attended to.
 
 <div style="text-align: center;">
-  <img src="{{ "/images/speech-comprehension/EEG-pilot.jpeg" | relative_url }}" width="600">
+  <img src="{{ "/images/binaural-cues/EEG-pilot.jpeg" | relative_url }}" width="600">
 </div>
 
 <!-- section break -->
@@ -60,8 +60,3 @@ For more information, see [the Wikipedia page on Electroencephalography (EEG)](h
 EEG tasks are non-invasive and commonly used in research. Participants are allowed to take breaks and stop at any time.
 
 Please see the [Methods section]({{ "/methods/" | relative_url }}) for more information on EEG.
-
-<!-- section break -->
-
-## Interested in participating?
-Email us at <a href="mailto:soundlab@mcmaster.ca">soundlab@mcmaster.ca</a>.
