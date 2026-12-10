@@ -11,7 +11,7 @@ This webpage provides general information about the study and the research metho
 <!-- section break -->
 
 ## Project Overview
-This study investigates how the brain separates and understands speech when multiple people are talking at the same time. In everyday environments such as restaurants or crowded spaces, our brains must focus on one speaker while ignoring others. This research examines how spatial hearing cues help the brain separate competing speech signals. 
+This study investigates how the brain separates and understands speech when multiple people are talking at the same time. This is common in everyday environments such as restaurants or crowded spaces. This research examines how spatial hearing cues help the brain separate competing speech signals. 
 
 <!-- <div style="text-align: center;">
   <img src="{{ "/images/binaural/sound-loc.png" | relative_url }}" width="600">
